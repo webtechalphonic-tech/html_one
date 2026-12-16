@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Digital Growth</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="header"></div>
+
+    <main>
+        <section class="page-hero">
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h1>Have A Vision?<br><span>Let's Make It Happen.</span></h1>
+            <p>Tell us about your business and goals. Let's explore how we can help you grow.</p>
+        </section>
+
+        <section class="section contact-layout">
+            <div class="contact-details">
+                <span class="eyebrow">GET IN TOUCH</span>
+                <h2>Let's Start A<br><span>Conversation.</span></h2>
+                <p>Have a question or a project in mind? Reach out to our team.</p>
+                <div class="contact-item"><span>✉</span><div><small>EMAIL US</small><strong>hello@youragency.com</strong></div></div>
+                <div class="contact-item"><span>☎</span><div><small>CALL US</small><strong>+91 98765 43210</strong></div></div>
+                <div class="contact-item"><span>⌖</span><div><small>VISIT US</small><strong>Your City, India</strong></div></div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <h3>Tell Us About Your Project</h3>
+                <div class="form-row">
+                    <label>Your Name<input type="text" name="name" placeholder="Enter your name" required></label>
+                    <label>Email Address<input type="email" name="email" placeholder="Enter your email" required></label>
+                </div>
+                <label>Phone Number<input type="tel" name="phone" placeholder="Enter your phone number" required></label>
+                <label>Service Interested In
+                    <select name="service" required>
+                        <option value="">Select a service</option>
+                        <option>SEO Services</option>
+                        <option>Google Ads</option>
+                        <option>Social Media Marketing</option>
+                        <option>Meta Ads</option>
+                        <option>Website Development</option>
+                        <option>Content Marketing</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+                <label>Tell Us About Your Project<textarea name="message" rows="4" placeholder="Write your message..." required></textarea></label>
+                <button type="submit" class="btn btn-primary">Send Message ↗</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+    <script src="js/script.js"></script>
+</body>
+</html>
